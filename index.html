@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Resort Feedback & Report System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+
+        <div class="logo">
+            Paradise <span>Cove</span>
+        </div>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#feedback">Feedback</a>
+            <a href="#report">Report Issue</a>
+            <a href="#dashboard">Dashboard</a>
+        </div>
+
+    </nav>
+
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <p class="small-title">
+                PARADISE COVE RESORT
+            </p>
+
+            <h1>
+                Your Experience<br>
+                <span>Matters to Us.</span>
+            </h1>
+
+            <p>
+                Tell us about your stay, provide feedback,
+                or report an issue directly to our resort
+                management team.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#feedback" class="btn">
+                    Give Feedback
+                </a>
+
+                <a href="#report" class="btn danger">
+                    Report an Issue
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FEATURES -->
+    <section class="features">
+
+        <div class="section-heading">
+
+            <p>HOW CAN WE HELP?</p>
+
+            <h2>
+                We're Listening
+            </h2>
+
+        </div>
+
+
+        <div class="feature-grid">
+
+            <div class="feature-card">
+
+                <div class="icon">
+                    ⭐
+                </div>
+
+                <h3>
+                    Guest Feedback
+                </h3>
+
+                <p>
+                    Rate your experience and tell us what
+                    you enjoyed or what we can improve.
+                </p>
+
+            </div>
+
+
+            <div class="feature-card">
+
+                <div class="icon">
+                    🚨
+                </div>
+
+                <h3>
+                    Report an Issue
+                </h3>
+
+                <p>
+                    Report maintenance, safety,
+                    cleanliness, or service problems.
+                </p>
+
+            </div>
+
+
+            <div class="feature-card">
+
+                <div class="icon">
+                    💡
+                </div>
+
+                <h3>
+                    Suggestions
+                </h3>
+
+                <p>
+                    Share ideas that could make our
+                    resort experience even better.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FEEDBACK -->
+    <section class="form-section" id="feedback">
+
+        <div class="form-wrapper">
+
+            <div class="section-heading">
+
+                <p>GUEST EXPERIENCE</p>
+
+                <h2>
+                    Leave Your Feedback
+                </h2>
+
+                <span>
+                    Your feedback helps us improve our service.
+                </span>
+
+            </div>
+
+
+            <form id="feedbackForm">
+
+                <div class="form-grid">
+
+                    <div class="input-group">
+
+                        <label>
+                            Full Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="feedbackName"
+                            placeholder="Juan Dela Cruz"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label>
+                            Email Address
+                        </label>
+
+                        <input
+                            type="email"
+                            id="feedbackEmail"
+                            placeholder="you@example.com"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <div class="input-group">
+
+                    <label>
+                        How would you rate your experience?
+                    </label>
+
+                    <div class="rating" id="rating">
+
+                        <button type="button" data-rating="1">
+                            ★
+                        </button>
+
+                        <button type="button" data-rating="2">
+                            ★
+                        </button>
+
+                        <button type="button" data-rating="3">
+                            ★
+                        </button>
+
+                        <button type="button" data-rating="4">
+                            ★
+                        </button>
+
+                        <button type="button" data-rating="5">
+                            ★
+                        </button>
+
+                    </div>
+
+                    <input
+                        type="hidden"
+                        id="feedbackRating"
+                        value="0"
+                    >
+
+                </div>
+
+
+                <div class="input-group">
+
+                    <label>
+                        Feedback Category
+                    </label>
+
+                    <select id="feedbackCategory" required>
+
+                        <option value="">
+                            Select category
+                        </option>
+
+                        <option value="Room">
+                            Room
+                        </option>
+
+                        <option value="Restaurant">
+                            Restaurant & Food
+                        </option>
+
+                        <option value="Pool">
+                            Swimming Pool
+                        </option>
+
+                        <option value="Staff">
+                            Staff & Service
+                        </option>
+
+                        <option value="Cleanliness">
+                            Cleanliness
+                        </option>
+
+                        <option value="Facilities">
+                            Facilities
+                        </option>
+
+                        <option value="Other">
+                            Other
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="input-group">
+
+                    <label>
+                        Your Feedback
+                    </label>
+
+                    <textarea
+                        id="feedbackMessage"
+                        placeholder="Tell us about your experience..."
+                        required
+                    ></textarea>
+
+                </div>
+
+
+                <button
+                    type="submit"
+                    class="submit-btn"
+                >
+                    Submit Feedback
+                </button>
+
+                <p
+                    id="feedbackMessageStatus"
+                    class="form-status"
+                ></p>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- REPORT -->
+    <section class="report-section" id="report">
+
+        <div class="form-wrapper">
+
+            <div class="section-heading">
+
+                <p>RESORT REPORTING</p>
+
+                <h2>
+                    Report a Specific Issue
+                </h2>
+
+                <span>
+                    Please provide accurate information so
+                    our management team can investigate.
+                </span>
+
+            </div>
+
+
+            <form id="reportForm">
+
+                <div class="form-grid">
+
+                    <div class="input-group">
+
+                        <label>
+                            Guest Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="reportName"
+                            placeholder="Juan Dela Cruz"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label>
+                            Room Number
+                        </label>
+
+                        <input
+                            type="text"
+                            id="roomNumber"
+                            placeholder="Example: 204"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <div class="input-group">
+
+                    <label>
+                        Report Type
+                    </label>
+
+                    <select id="reportType" required>
+
+                        <option value="">
+                            Select report type
+                        </option>
+
+                        <option value="Maintenance">
+                            Maintenance Problem
+                        </option>
+
+                        <option value="Cleanliness">
+                            Cleanliness Problem
+                        </option>
+
+                        <option value="Staff Complaint">
+                            Staff / Service Complaint
+                        </option>
+
+                        <option value="Safety">
+                            Safety Concern
+                        </option>
+
+                        <option value="Noise">
+                            Noise Complaint
+                        </option>
+
+                        <option value="Lost Item">
+                            Lost Item
+                        </option>
+
+                        <option value="Other">
+                            Other
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="input-group">
+
+                    <label>
+                        Exact Location
+                    </label>
+
+                    <input
+                        type="text"
+                        id="issueLocation"
+                        placeholder="Example: Room 204 / Swimming Pool"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="input-group">
+
+                    <label>
+                        Priority
+                    </label>
+
+                    <select id="priority" required>
+
+                        <option value="">
+                            Select priority
+                        </option>
+
+                        <option value="Low">
+                            Low
+                        </option>
+
+                        <option value="Medium">
+                            Medium
+                        </option>
+
+                        <option value="High">
+                            High
+                        </option>
+
+                        <option value="Urgent">
+                            Urgent
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="input-group">
+
+                    <label>
+                        Date of Incident
+                    </label>
+
+                    <input
+                        type="date"
+                        id="incidentDate"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="input-group">
+
+                    <label>
+                        Detailed Description
+                    </label>
+
+                    <textarea
+                        id="reportDescription"
+                        placeholder="Describe specifically what happened..."
+                        required
+                    ></textarea>
+
+                </div>
+
+
+                <button
+                    type="submit"
+                    class="submit-btn danger-btn"
+                >
+                    Submit Report
+                </button>
+
+
+                <p
+                    id="reportMessageStatus"
+                    class="form-status"
+                ></p>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- DASHBOARD -->
+    <section
+        class="dashboard-section"
+        id="dashboard"
+    >
+
+        <div class="section-heading light">
+
+            <p>MANAGEMENT</p>
+
+            <h2>
+                Resort Reports Dashboard
+            </h2>
+
+        </div>
+
+
+        <div class="stats">
+
+            <div class="stat-card">
+
+                <span>
+                    Total Reports
+                </span>
+
+                <strong id="totalReports">
+                    0
+                </strong>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <span>
+                    Feedback
+                </span>
+
+                <strong id="totalFeedback">
+                    0
+                </strong>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <span>
+                    Issues
+                </span>
+
+                <strong id="totalIssues">
+                    0
+                </strong>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <span>
+                    Average Rating
+                </span>
+
+                <strong id="averageRating">
+                    0
+                </strong>
+
+            </div>
+
+        </div>
+
+
+        <div class="reports-container">
+
+            <div class="reports-header">
+
+                <h3>
+                    Recent Reports
+                </h3>
+
+                <button
+                    id="refreshReports"
+                    class="refresh-btn"
+                >
+                    Refresh
+                </button>
+
+            </div>
+
+
+            <div id="reportsList">
+
+                <div class="loading">
+                    Loading reports...
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <footer>
+
+        <h3>
+            Paradise Cove Resort
+        </h3>
+
+        <p>
+            Guest Feedback & Reporting System
+        </p>
+
+        <p>
+            © 2026 Paradise Cove Resort
+        </p>
+
+    </footer>
+
+
+    <!-- FIREBASE -->
+
+    <script type="module" src="app.js"></script>
+
+</body>
+</html>
